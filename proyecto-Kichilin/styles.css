@@ -1,0 +1,124 @@
+:root{
+    --verde-principal:#2FAE9B;
+    --verde-oscuro:#1C7C6F;
+    --amarillo:#F4C542;
+    --gris:#333333;
+    --gris-claro:#f8f9fa;
+    --blanco:#ffffff;
+}
+
+body{
+    background: linear-gradient(135deg, #e8f6f3, #ffffff);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.bg-verde-oscuro{
+    background: linear-gradient(90deg, var(--verde-oscuro), var(--verde-principal));
+}
+
+.navbar-brand{
+    letter-spacing: 1px;
+    font-size: 1.4rem;
+}
+
+.bg-verde-principal{
+    background: linear-gradient(135deg, var(--verde-principal), var(--verde-oscuro));
+}
+
+header h1{
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+header p{
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.text-verde{
+    color: var(--verde-principal);
+    font-weight: bold;
+}
+
+.btn-verde{
+    background: linear-gradient(45deg, var(--verde-principal), var(--verde-oscuro));
+    color: white;
+    border: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn-verde:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-marca{
+    background: linear-gradient(45deg, var(--amarillo), #ffdd75);
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn-marca:hover{
+    background: linear-gradient(45deg, var(--verde-principal), var(--verde-oscuro));
+    color: white;
+    transform: translateY(-3px);
+}
+
+.producto-card{
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.4s;
+    background-color: var(--blanco);
+}
+
+.producto-card img{
+    height: 220px;
+    object-fit: cover;
+}
+
+.producto-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+section{
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+#perros{
+    background-color: var(--gris-claro);
+}
+
+#gatos{
+    background: linear-gradient(135deg, #ffffff, #f0fbf9);
+}
+
+form{
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.form-control{
+    border-radius: 15px;
+}
+
+.form-control:focus{
+    border-color: var(--verde-principal);
+    box-shadow: 0 0 0 0.2rem rgba(47,174,155,0.25);
+}
+#sobre img{
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+#sobre img:hover{
+    transform: scale(1.05);
+}
